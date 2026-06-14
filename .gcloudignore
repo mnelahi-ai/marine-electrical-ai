@@ -1,0 +1,11 @@
+# Files NOT uploaded to App Engine (App Engine rebuilds these in the cloud).
+.git
+.gitignore
+node_modules/
+.next/
+npm-debug.log
+.claude/
+README.md
+# Keep vitest tests out of the deploy bundle
+**/__tests__/
+vitest.config.ts

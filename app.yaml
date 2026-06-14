@@ -1,0 +1,13 @@
+# Google App Engine — Standard environment, Node.js runtime.
+# App Engine automatically runs `npm install` then `npm run build`
+# (next build) on deploy, then `npm start` (next start). Next.js honours
+# the PORT env var that App Engine injects (8080), so no extra flags needed.
+runtime: nodejs20
+
+# Smallest standard instance class; raise if build/runtime needs more memory.
+instance_class: F2
+
+handlers:
+  - url: /.*
+    script: auto
+    secure: always
